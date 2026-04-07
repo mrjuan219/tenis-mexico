@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Tenis México | Academia de Tenis</title>
+    
+    <meta name="description" content="Nuestra academia ofrece programas de tenis para todas las edades y niveles: Mini Tenis, Juvenil, Competencia y Adultos. ¡Inscríbete hoy!" />
+    <meta property="og:url" content="http://www.tenismexico.com.mx/academia.html" />
+    <meta property="og:site_name" content="Grand Tenis México" />
+    <meta property="og:title" content="Grand Tenis México - Academia" />
+    <meta property="og:description" content="Programas de formación profesional en tenis: Mini Tenis, Juvenil, Competencia y Adultos." />
+    <meta property="og:image" content="http://www.tenismexico.com.mx/images/facebook/facebook_share_academia.jpg" />
+    <meta property="og:type" content="website" />
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <script src="https://kit.fontawesome.com/cc94a26a8d.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables y Reset */
+        :root {
+            --color-azul: #003366;
+            --color-verde: #8DC63F;
+            --color-blanco: #FFFFFF;
+            --color-gris-claro: #F4F6F8;
+            --color-gris-oscuro: #333333;
+            --font-principal: 'Barlow', sans-serif;
+            --shadow-suave: 0 4px 15px rgba(0, 0, 0, 0.1);
+            --shadow-fuerte: 0 8px 25px rgba(0, 0, 0, 0.15);
+            --border-radius: 8px;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font-principal);
+            color: var(--color-gris-oscuro);
+            line-height: 1.6;
+            background-color: var(--color-blanco);
+            padding-top: 70px; /* Ajuste para el header fijo */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            color: var(--color-verde);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: var(--color-azul);
+        }
+        /* Tipografía y Títulos */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.5rem; }
+        h3 { font-size: 1.5rem; }
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--color-azul);
+        }
+        .color-verde { color: var(--color-verde); }
+        .color-blanco { color: var(--color-blanco); }
+
+        /* PATRÓN: HEADER (STICKY, FLEXBOX) */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            box-shadow: var(--shadow-suave);
+            padding: 10px 0;
+        }
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+        .main-nav li {
+            margin-left: 25px;
+        }
+        .main-nav a {
+            color: var(--color-azul);
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 5px 0;
+            position: relative;
+            text-transform: uppercase;
+        }
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--color-verde);
+            transition: width 0.3s ease-out;
+        }
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+            width: 100%;
+        }
+        .nav-icon {
+            font-size: 1.2rem;
+        }
+        .nav-icon:hover::after { width: 0; }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-azul);
+            cursor: pointer;
+        }
+
+        /* PATRÓN: HERO SECTION CON BANNER (COHERENCIA CON INDEX) */
+        .hero {
+            position: relative;
+            height: 50vh; /* Más corto que el Home */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--color-blanco);
+            background: url('images/banner_academia_hero.jpg') no-repeat center center/cover;
+            margin-bottom: 40px;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 33, 66, 0.7);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 0;
+        }
+
+        /* PATRÓN: CARDS DE PROGRAMAS (GRID) */
+        .programas-section {
+            padding: 40px 0 80px;
+        }
+        .programas-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 columnas en escritorio */
+            gap: 30px;
+        }
+        .programa-card {
+            background-color: var(--color-gris-claro);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-suave);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        .programa-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-fuerte);
+        }
+        .programa-card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 5px solid var(--color-verde);
+        }
+        .programa-card-info {
+            padding: 25px;
+        }
+        .programa-card-info h3 {
+            color: var(--color-azul);
+            margin-bottom: 10px;
+        }
+        .programa-card-info p {
+            font-size: 0.95rem;
+        }
+        .btn-programa {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 20px;
+            background-color: var(--color-verde);
+            color: var(--color-azul);
+            border-radius: 50px;
+            font-weight: 700;
+            transition: background-color 0.3s;
+        }
+        .btn-programa:hover {
+            background-color: #76ab30;
+            color: var(--color-blanco);
+        }
+
+        /* PATRÓN: TABLA DE HORARIOS (RESPONSIVE) */
+        .horarios-section {
+            padding: 60px 0;
+            background-color: var(--color-gris-claro);
+        }
+        .horarios-table-wrapper {
+            overflow-x: auto;
+            box-shadow: var(--shadow-suave);
+            border-radius: var(--border-radius);
+            background-color: var(--color-blanco);
+        }
+        .horarios-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px; /* Asegura scroll en móviles */
+        }
+        .horarios-table th, .horarios-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        .horarios-table thead th {
+            background-color: var(--color-azul);
+            color: var(--color-blanco);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .horarios-table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .horarios-table tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+        .horario-nivel {
+            font-weight: 700;
+            color: var(--color-verde);
+        }
+
+        /* PATRÓN: INFO ADICIONAL (FLEXBOX) */
+        .info-adicional {
+            display: flex;
+            gap: 30px;
+            padding: 40px 0 80px;
+        }
+        .info-item {
+            flex: 1;
+            padding: 20px;
+            border: 2px solid var(--color-verde);
+            border-radius: var(--border-radius);
+            text-align: center;
+        }
+        .info-item h4 {
+            color: var(--color-azul);
+            margin-bottom: 10px;
+        }
+        .info-item i {
+            font-size: 2rem;
+            color: var(--color-verde);
+            margin-bottom: 10px;
+        }
+        
+        /* PATRÓN: FOOTER (GRID) */
+        .site-footer {
+            background-color: var(--color-azul);
+            color: var(--color-blanco);
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--color-verde);
+        }
+        .footer-logo {
+            max-width: 100px;
+        }
+        .footer-menu {
+            list-style: none;
+        }
+        .footer-menu li {
+            margin-bottom: 10px;
+        }
+        .footer-menu a {
+            color: var(--color-blanco);
+            opacity: 0.8;
+        }
+        .footer-menu a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+        }
+        .social-icons a {
+            color: var(--color-blanco);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            opacity: 0.8;
+        }
+        .social-icons a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+            transform: scale(1.1);
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* PATRÓN: BOTONES FLOTANTES */
+        .floating-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .float-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: var(--color-blanco);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.8rem;
+            box-shadow: var(--shadow-fuerte);
+            transition: transform 0.3s ease;
+        }
+        .float-btn:hover {
+            transform: scale(1.1);
+            color: var(--color-blanco);
+        }
+        .whatsapp-btn { background-color: #25D366; }
+        .linktree-btn { background-color: var(--color-azul); }
+        .btn-login {
+            text-transform: none !important;
+            font-weight: 700 !important;
+            padding: 8px 15px !important;
+            border-radius: 5px !important;
+            background-color: var(--color-azul) !important;
+            color: var(--color-blanco) !important;
+            transition: background-color 0.3s ease, transform 0.2s ease !important;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .btn-login:hover {
+            background-color: #004d99 !important;
+            transform: scale(1.02);
+        }
+        .btn-login::after {
+            content: none !important;
+        }
+        
+        /* Animaciones (Coherencia con Index) */
+        .animate-on-load {
+            animation: fadeInSlideUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        .animate-on-load:nth-child(2) { animation-delay: 0.2s; }
+        .animate-on-load:nth-child(3) { animation-delay: 0.4s; }
+        .hidden {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @keyframes fadeInSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* MEDIA QUERIES (RESPONSIVE) */
+        @media (max-width: 992px) {
+            .hero { height: 40vh; }
+            .hero h1 { font-size: 2.5rem; }
+            .programas-grid {
+                grid-template-columns: repeat(2, 1fr); /* 2 columnas en tableta */
+            }
+            .info-adicional {
+                flex-direction: column;
+            }
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            body { padding-top: 60px; } 
+            .site-header { padding: 5px 0; }
+            .logo img { height: 45px; }
+            .hero { height: 35vh; margin-bottom: 20px;}
+            .hero h1 { font-size: 2rem; }
+            .main-nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-blanco);
+                flex-direction: column;
+                padding: 20px 0;
+                box-shadow: var(--shadow-suave);
+            }
+            .main-nav.nav-open ul { display: flex; }
+            .main-nav li { margin: 10px 0; text-align: center; }
+            .menu-toggle { display: block; }
+            
+            .programas-grid {
+                grid-template-columns: 1fr; /* 1 columna en móvil */
+            }
+            .programas-section, .horarios-section {
+                padding: 40px 0;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-col { text-align: center; }
+            .footer-logo { margin: 0 auto; }
+            
+            /* Ocultar botones flotantes para el menú inferior en móvil (si se aplica) */
+            .floating-buttons { display: none; } 
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo_horizontal_tenis_mexico.png" alt="Logo Grand Tenis México">
+            </a>
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="academia.html" class="active">Academia</a></li>
+                    <li><a href="profesores.html">Profesores</a></li>
+                    <li><a href="torneos.html">Torneos</a></li>
+                    <li><a href="clubes.html">Clubes</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="login.html" class="btn-login"><i class="fas fa-user-circle"></i> Iniciar Sesión</a></li>
+                    <li><a href="https://goo.gl/maps/KPqsBMU9KxwmjyMm6" target="_blank" class="nav-icon"><i class="fa-sharp fa-solid fa-location-dot"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="animate-on-load">Academia de Tenis 🎾</h1>
+                <p class="animate-on-load">Desarrollamos talento y pasión por el deporte blanco.</p>
+            </div>
+        </section>
+
+        <section class="programas-section">
+            <div class="container hidden">
+                <h2 class="section-title color-verde">Nuestros Programas de Formación</h2>
+                <p style="text-align: center; margin-bottom: 40px;">Contamos con un sistema de enseñanza escalable, diseñado para optimizar el desarrollo de cada alumno, desde los 5 años hasta el nivel profesional.</p>
+
+                <div class="programas-grid">
+                    
+                    <article class="programa-card">
+                        <img class="programa-card-img" src="images/academia/ninos01.jpg" alt="Niños jugando Mini Tenis">
+                        <div class="programa-card-info">
+                            <h3>Mini Tenis (5-10 años)</h3>
+                            <p>Introducción al tenis con pelotas de baja compresión y canchas reducidas, enfocada en la diversión y el desarrollo motor.</p>
+                            <a href="#horarios" class="btn-programa">Ver Horarios</a>
+                        </div>
+                    </article>
+
+                    <article class="programa-card">
+                        <img class="programa-card-img" src="images/academia/juvenil01.jpg" alt="Jóvenes entrenando">
+                        <div class="programa-card-info">
+                            <h3>Nivel Juvenil (11-17 años)</h3>
+                            <p>Enfoque técnico, táctico y físico para el desarrollo de jugadores que buscan participar en competencias y torneos locales.</p>
+                            <a href="#horarios" class="btn-programa">Ver Horarios</a>
+                        </div>
+                    </article>
+                    
+                    <article class="programa-card">
+                        <img class="programa-card-img" src="images/academia/adultos01.jpg" alt="Jugador de tenis en competencia">
+                        <div class="programa-card-info">
+                            <h3>Alto Rendimiento</h3>
+                            <p>Entrenamiento intensivo y personalizado para jugadores con aspiraciones a nivel universitario, nacional o profesional.</p>
+                            <a href="contacto.html" class="btn-programa">Consulta Privada</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        
+        <section id="horarios" class="horarios-section">
+            <div class="container hidden">
+                <h2 class="section-title">Horarios y Precios</h2>
+                <div class="horarios-table-wrapper">
+                    <table class="horarios-table">
+                        <thead>
+                            <tr>
+                                <th>Nivel</th>
+                                <th>Días</th>
+                                <th>Horario</th>
+                                <th>Precio Mensual</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="horario-nivel">Mini Tenis</td>
+                                <td>Lunes, Miércoles y Viernes</td>
+                                <td>16:00 - 17:00 hrs</td>
+                                <td>$1,500 MXN</td>
+                            </tr>
+                            <tr>
+                                <td class="horario-nivel">Juvenil (Iniciación)</td>
+                                <td>Martes y Jueves</td>
+                                <td>17:00 - 18:30 hrs</td>
+                                <td>$1,800 MXN</td>
+                            </tr>
+                            <tr>
+                                <td class="horario-nivel">Juvenil (Intermedio)</td>
+                                <td>Lunes a Viernes</td>
+                                <td>18:30 - 20:00 hrs</td>
+                                <td>$2,500 MXN</td>
+                            </tr>
+                            <tr>
+                                <td class="horario-nivel">Adultos (Clases Grupales)</td>
+                                <td>Sábados</td>
+                                <td>10:00 - 12:00 hrs</td>
+                                <td>$1,200 MXN</td>
+                            </tr>
+                            <tr>
+                                <td class="horario-nivel">Adultos (Clases Privadas)</td>
+                                <td colspan="3">Horario a convenir con el profesor. <a href="profesores.html">Ver Profesores</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="programas-section" style="background-color: var(--color-blanco);">
+            <div class="container hidden">
+                <h2 class="section-title color-azul">¿Por qué Elegirnos?</h2>
+                <div class="info-adicional">
+                    <div class="info-item">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Profesores Certificados</h4>
+                        <p>Nuestro equipo cuenta con la máxima certificación en la enseñanza del tenis.</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Eventos y Torneos</h4>
+                        <p>Oportunidades constantes para competir y evaluar el progreso de cada alumno.</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Atención Personalizada</h4>
+                        <p>Grupos reducidos para garantizar la corrección y el seguimiento individualizado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="text-align: center;">
+                    <img src="images/logo-tenis-blanco.png" alt="Logo Tenis México Blanco" class="footer-logo">
+                    <p class="color-blanco" style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">&copy; <script>document.write(new Date().getFullYear())</script> Grand Tenis México.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menú</h4>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Nuestros Servicios</h4>
+                    <ul class="footer-menu">
+                        <li><a href="academia.html">Academia</a></li>
+                        <li><a href="profesores.html">Profesores</a></li>
+                        <li><a href="torneos.html">Torneos</a></li>
+                        <li><a href="clubes.html">Clubes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/GrandTenisMexico" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="http://www.instagram.com/grandtenismexico" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@tennismexicoacademy4509/videos" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="linktree.html" class="float-btn linktree-btn" aria-label="Ver todos nuestros enlaces">
+            <i class="fa-sharp fa-solid fa-sitemap"></i>
+        </a>
+        <a href="https://wa.me/525632098336" target="_blank" class="float-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Lógica para el menú móvil
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mainNav = document.querySelector('.main-nav');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    mainNav.classList.toggle('nav-open');
+                });
+            }
+
+            // Lógica para la animación al hacer scroll (Intersection Observer)
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            const hiddenElements = document.querySelectorAll('.hidden');
+            hiddenElements.forEach(el => observer.observe(el));
+            
+            // Script para el año del copyright
+            const currentYear = new Date().getFullYear();
+            const footerYearElement = document.querySelector('.footer-col:first-child p script');
+            if (footerYearElement) {
+                footerYearElement.outerHTML = currentYear;
+            }
+        });
+    </script>
+</body>
+</html>

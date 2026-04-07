@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tenismexico.com.mx/sitemap-index.xml
+Sitemap: https://tenismexico.com.mx/sitemap-index-1.xml
+Sitemap: https://tenismexico.com.mx/sitemap.xml

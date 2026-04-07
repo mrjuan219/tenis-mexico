@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Ejemplo de Parallax con HTML y CSS</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .parallax {
+        background-image: url('images/somos/somos-general1.jpg');
+        background-attachment: fixed;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+        position: relative;
+      }
+      .parallax-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parallax">
+      <div class="parallax-content">
+        <h1>¡Bienvenido al efecto parallax!</h1>
+        <p>Este es un ejemplo sencillo de cómo crear un efecto parallax utilizando HTML y CSS.</p>
+      </div>
+    </div>
+    <div>
+      <p>Este es el contenido debajo del efecto parallax.</p>
+    </div>
+  </body>
+</html>

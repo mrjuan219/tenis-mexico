@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Tenis México :: 2do Simposio Internacional 2022</title>
+    <meta name="description" content="Información, video y galería del 2do Simposio Internacional de Profesores, un evento de capacitación de vanguardia de Grand Tenis México en Guadalajara 2022.">
+    <meta property="og:url" content="http://www.tenismexico.com.mx/simposio-profesores-2022.html" />
+    <meta property="og:site_name" content="Grand Tenis México" />
+    <meta property="og:title" content="Grand Tenis México - 2do Simposio Internacional 2022" />
+    <meta property="og:description" content="Video y galería del 2do Simposio Internacional de Profesores de Tenis, Guadalajara 2022." />
+    <meta property="og:image" content="http://www.tenismexico.com.mx/images/facebook/facebook_share.jpg" />
+    <meta property="og:type" content="website" /> 
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="mask-icon" href="../safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <script src="https://kit.fontawesome.com/cc94a26a8d.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-azul: #003366;
+            --color-verde: #8DC63F;
+            --color-fosfo: #CCFF00;
+            --color-blanco: #FFFFFF;
+            --color-gris-claro: #F4F6F8;
+            --color-gris-oscuro: #333333;
+            --font-principal: 'Barlow', sans-serif;
+            --shadow-suave: 0 4px 15px rgba(0, 0, 0, 0.1);
+            --shadow-fuerte: 0 8px 25px rgba(0, 0, 0, 0.15);
+            --border-radius: 8px;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font-principal);
+            color: var(--color-gris-oscuro);
+            line-height: 1.6;
+            background-color: var(--color-blanco);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            color: var(--color-verde);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: var(--color-azul);
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        .color-verde { color: var(--color-verde); }
+        .color-azul { color: var(--color-azul); }
+        .txt-centrado { text-align: center; }
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-suave);
+            padding: 10px 0;
+        }
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+        .main-nav li {
+            margin-left: 25px;
+        }
+        .main-nav a {
+            color: var(--color-azul);
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 5px 0;
+            position: relative;
+            text-transform: uppercase;
+        }
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--color-verde);
+            transition: width 0.3s ease-out;
+        }
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+            width: 100%;
+        }
+        .nav-icon {
+            font-size: 1.2rem;
+        }
+        .nav-icon:hover::after { width: 0; }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-azul);
+            cursor: pointer;
+        }
+        
+        .page-hero {
+            position: relative;
+            height: 40vh;
+            min-height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--color-blanco);
+            margin-top: 70px;
+            background-color: var(--color-azul);
+            background-size: cover;
+            background-position: center;
+            /* Imagen de fondo genérica para el hero */
+            background-image: url('../images/barraTenis.jpg'); 
+        }
+        .page-hero .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 33, 66, 0.75);
+            z-index: 1;
+        }
+        .page-hero .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .page-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+        }
+
+        /* --- Contenido del Simposio --- */
+        .simposio-content-section {
+            padding: 60px 0;
+        }
+        .event-details {
+            max-width: 900px;
+            margin: 0 auto 30px;
+            text-align: center;
+        }
+        .event-details h1 {
+            font-size: 3rem;
+            margin-bottom: 5px;
+        }
+        .event-details h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .event-details p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-fuerte);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* --- Galería de Imágenes --- */
+        .image-gallery {
+            padding: 40px 0;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-suave);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-item::after {
+            content: "\f002"; /* Icono de lupa */
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2rem;
+            color: var(--color-blanco);
+            background-color: rgba(0, 51, 102, 0.7);
+            padding: 15px;
+            border-radius: 50%;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+        .gallery-item:hover img {
+            opacity: 0.7;
+        }
+
+        /* --- Sección de otras áreas y footer --- */
+        .other-areas-section {
+            padding: 60px 0;
+            background-color: var(--color-gris-claro);
+        }
+        .area-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .area-link {
+            display: block;
+            text-align: center;
+            padding: 20px 10px;
+            border-radius: var(--border-radius);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: var(--color-blanco);
+            box-shadow: var(--shadow-suave);
+        }
+        .area-link:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-fuerte);
+        }
+        .area-link img {
+            max-height: 80px;
+            margin: 0 auto 10px;
+        }
+        .area-link h4 {
+            font-size: 1.1rem;
+            color: var(--color-verde);
+            font-weight: 700;
+        }
+        .divider-bar {
+            height: 30px;
+            background-color: var(--color-fosfo);
+            width: 100%;
+            margin: 0;
+        }
+
+        .site-footer {
+            background-color: var(--color-azul);
+            color: var(--color-blanco);
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--color-verde);
+        }
+        .footer-logo {
+            max-width: 100px;
+        }
+        .footer-menu {
+            list-style: none;
+        }
+        .footer-menu li {
+            margin-bottom: 10px;
+        }
+        .footer-menu a {
+            color: var(--color-blanco);
+            opacity: 0.8;
+        }
+        .footer-menu a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+        }
+        .social-icons a {
+            color: var(--color-blanco);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            opacity: 0.8;
+        }
+        .social-icons a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+            transform: scale(1.1);
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        /* Animaciones y elementos flotantes */
+        .hidden {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .floating-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .float-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: var(--color-blanco);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.8rem;
+            box-shadow: var(--shadow-fuerte);
+            transition: transform 0.3s ease;
+        }
+        .float-btn:hover {
+            transform: scale(1.1);
+            color: var(--color-blanco);
+        }
+        .whatsapp-btn { background-color: #25D366; }
+        .linktree-btn { background-color: var(--color-azul); }
+
+        /* Media Queries */
+        @media (max-width: 992px) {
+            .page-hero h1 { font-size: 3rem; }
+            .footer-grid, .area-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .event-details h1 { font-size: 2.5rem; }
+            .event-details h2 { font-size: 1.8rem; }
+        }
+        @media (max-width: 768px) {
+            .main-nav ul { display: none; /* Ocultar menú en móvil */ }
+            .main-nav.nav-open ul { display: flex; flex-direction: column; }
+            .menu-toggle { display: block; }
+            .footer-grid, .area-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-col { text-align: center; }
+            .footer-logo { margin: 0 auto; }
+            .page-hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <img src="../images/logo_horizontal_tenis_mexico.png" alt="Logo Grand Tenis México">
+            </a>
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../quienes-somos.html">Quiénes Somos</a></li>
+                    <li><a href="../academia.html">Academia</a></li>
+                    <li><a href="../profesores.html" class="active">Profesores</a></li>
+                    <li><a href="../torneos.html">Torneos</a></li>
+                    <li><a href="../clubes.html">Clubes</a></li>
+                    <li><a href="../contacto.html">Contacto</a></li>
+                    <li><a href="https://goo.gl/maps/KPqsBMU9KxwmjyMm6" target="_blank" class="nav-icon"><i class="fa-sharp fa-solid fa-location-dot"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <h1 class="hidden">2do Simposio Internacional</h1>
+            </div>
+        </section>
+        
+        <section class="simposio-content-section container">
+            <div class="event-details hidden">
+                <h1 class="color-azul">Eventos Anteriores</h1>
+                <h2 class="color-verde">2do Simposio Internacional Profesores Tenis México</h2>
+            </div>
+            
+            <div class="video-container hidden">
+                <iframe src="https://www.youtube.com/embed/nnUgBAWNI6M" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="event-details hidden" style="text-align: left; max-width: 900px;">
+                <p>Grand Tenis México llevó a cabo exitosamente el Segundo Simposio Internacional de Profesores, en las instalaciones del Club Atlas Chapalita, en Guadalajara Jalisco.</p>
+                <p>Contamos con la presencia de varias personalidades del tenis nacional e internacional: **Alejandro Sandoval, Agustín "Bebé" Moreno, Carlos Cano, Daniel Orsanic, Daniel Rossenbaum, Güido Lorandi, Gustavo Santoscoy, Hugo Muñoz, José Luis Fernández, Luis Enrique "La Araña" Herrera, Miguel Ortega y Mirza Alzaga.**</p>
+                <p>Profesionalismo, experiencia y un gran entusiasmo por parte de todos nuestros participantes y ponentes. Así se vivió este gran evento.</p>   
+            </div>
+
+            <h2 class="color-verde txt-centrado hidden">Galería</h2>
+            <div class="divider-bar hidden">
+                <img src="../images/barraColor.jpg" alt="Barra de color decorativa" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <section class="image-gallery container hidden">
+                <div class="gallery-grid">
+                    <a href="assets/images/01-1-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/01-1-816x540.jpg" alt="Profesores de Tenis Simposio 2022 1">
+                    </a>
+                    <a href="assets/images/001-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/001-816x540.jpg" alt="Profesores de Tenis Simposio 2022 2">
+                    </a>
+                    <a href="assets/images/02-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/02-816x540.jpg" alt="Profesores de Tenis Simposio 2022 3">
+                    </a>
+                    <a href="assets/images/03-1-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/03-1-816x540.jpg" alt="Profesores de Tenis Simposio 2022 4">
+                    </a>
+                    <a href="assets/images/04-1-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/04-1-816x540.jpg" alt="Profesores de Tenis Simposio 2022 5">
+                    </a>
+                    <a href="assets/images/05-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/05-816x540.jpg" alt="Profesores de Tenis Simposio 2022 6">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-41-816x1232.jpeg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-41-816x1232.jpeg" alt="Profesores de Tenis Simposio 2022 7">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-48-803x532.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-48-803x532.jpg" alt="Profesores de Tenis Simposio 2022 8">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-50-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-50-816x540.jpg" alt="Profesores de Tenis Simposio 2022 9">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-53-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-53-816x540.jpg" alt="Profesores de Tenis Simposio 2022 10">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-58-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-58-816x540.jpg" alt="Profesores de Tenis Simposio 2022 11">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-61-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-61-816x540.jpg" alt="Profesores de Tenis Simposio 2022 12">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-65-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-65-816x540.jpg" alt="Profesores de Tenis Simposio 2022 13">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-66-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-66-816x540.jpg" alt="Profesores de Tenis Simposio 2022 14">
+                    </a>
+                    <a href="assets/images/copia-de-dsc-67-816x540.jpg" class="gallery-item" target="_blank">
+                        <img src="assets/images/copia-de-dsc-67-816x540.jpg" alt="Profesores de Tenis Simposio 2022 15">
+                    </a>
+                </div>
+            </section>
+        </section>
+
+        <div class="divider-bar hidden">
+            <img src="../images/barraColor.jpg" alt="Barra de color decorativa" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <section class="other-areas-section container hidden">
+            <h2 class="color-azul txt-centrado" style="margin-bottom: 40px;">Conoce nuestras otras áreas</h2>
+            <div class="area-grid">
+                <a href="../torneos.html" class="area-link">
+                    <img src="../images/ico_torneos.png" alt="Icono de Torneos">
+                    <h4>Torneos</h4>
+                </a>
+                <a href="../academia.html" class="area-link">
+                    <img src="../images/ico_academia.png" alt="Icono de Academia">
+                    <h4>Academia</h4>
+                </a>
+                <a href="../profesores.html" class="area-link">
+                    <img src="../images/ico_profesores.png" alt="Icono de Profesores">
+                    <h4>Profesores</h4>
+                </a>
+                <a href="../clubes.html" class="area-link">
+                    <img src="../images/ico_clubes.png" alt="Icono de Clubes">
+                    <h4>Clubes</h4>
+                </a>
+            </div>
+        </section>
+        
+    </main>
+    <div class="divider-bar hidden">
+        </div>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../images/logo-tenis-blanco.png" alt="Logo Tenis México Blanco" class="footer-logo">
+                </div>
+                <div class="footer-col">
+                    <h4>Menú</h4>
+                    <ul class="footer-menu">
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../quienes-somos.html">Quiénes Somos</a></li>
+                        <li><a href="../contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Tenis</h4>
+                    <ul class="footer-menu">
+                        <li><a href="../academia.html">Academia</a></li>
+                        <li><a href="../profesores.html">Profesores</a></li>
+                        <li><a href="../torneos.html">Torneos</a></li>
+                        <li><a href="../clubes.html">Clubes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/GrandTenisMexico" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="http://www.instagram.com/grandtenismexico" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@tennismexicoacademy4509/videos" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <script>document.write(new Date().getFullYear())</script> Grand Tenis México. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="floating-buttons">
+        <a href="../linktree.html" class="float-btn linktree-btn" aria-label="Ver todos nuestros enlaces">
+            <i class="fa-sharp fa-solid fa-sitemap"></i>
+        </a>
+        <a href="https://wa.me/523311814090" target="_blank" class="float-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mainNav = document.querySelector('.main-nav');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    mainNav.classList.toggle('nav-open');
+                });
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            const hiddenElements = document.querySelectorAll('.hidden');
+            hiddenElements.forEach(el => observer.observe(el));
+            
+            // Reemplazar la imagen de fondo genérica con una de simposio
+            const pageHero = document.querySelector('.page-hero');
+            if (pageHero) {
+                // Se asume que esta imagen se encuentra en la carpeta padre
+                pageHero.style.backgroundImage = 'url(../images/simposio/simposio_2_banner.jpg)'; 
+            }
+        });
+    </script>
+</body>
+</html>

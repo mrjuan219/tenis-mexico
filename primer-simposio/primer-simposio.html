@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenis México | Curso & Simposium Profesores Tenis México</title>
+
+    <meta name="description" content="¡Bienvenido a Grand Tenis México! Somos una academia comprometida con la enseñanza, desarrollo y promoción del tenis en México desde hace más de 30 años." />
+    <meta property="og:url" content="http://www.tenismexico.com.mx/index.html" />
+    <meta property="og:site_name" content="Grand Tenis México" />
+    <meta property="og:title" content="Grand Tenis México - Curso & Simposium Profesores" />
+    <meta property="og:description" content="¡Bienvenido a Grand Tenis México! Somos una academia comprometida con la enseñanza, desarrollo y promoción del tenis en México desde hace más de 30 años." />
+    <meta property="og:image" content="http://www.tenismexico.com.mx/images/facebook/facebook_share.jpg" />
+    <meta property="og:type" content="website" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="mask-icon" href="../safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    <script src="https://kit.fontawesome.com/cc94a26a8d.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-azul: #003366;
+            --color-verde: #8DC63F;
+            --color-blanco: #FFFFFF;
+            --color-gris-claro: #F4F6F8;
+            --color-gris-oscuro: #333333;
+            --font-principal: 'Barlow', sans-serif;
+            --shadow-suave: 0 4px 15px rgba(0, 0, 0, 0.1);
+            --shadow-fuerte: 0 8px 25px rgba(0, 0, 0, 0.15);
+            --border-radius: 8px;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font-principal);
+            color: var(--color-gris-oscuro);
+            line-height: 1.6;
+            background-color: var(--color-blanco);
+            padding-top: 70px; /* Espacio para el header fijo */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            color: var(--color-verde);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: var(--color-azul);
+        }
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        h4 { font-size: 1.2rem; }
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--color-azul);
+            padding-top: 30px;
+        }
+        .section-subtitle {
+             text-align: center;
+            margin-bottom: 40px;
+        }
+        .color-verde { color: var(--color-verde); }
+        .color-azul { color: var(--color-azul); }
+
+        /* HEADER */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-suave);
+            padding: 10px 0;
+        }
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-logo {
+            height: 50px;
+            width: auto;
+        }
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+        .main-nav li {
+            margin-left: 25px;
+        }
+        .main-nav a {
+            color: var(--color-azul);
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 5px 0;
+            position: relative;
+            text-transform: uppercase;
+        }
+        .main-nav a.active {
+            color: var(--color-verde);
+        }
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--color-verde);
+            transition: width 0.3s ease-out;
+        }
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+            width: 100%;
+        }
+        .nav-icon {
+            font-size: 1.2rem;
+        }
+        .nav-icon:hover::after { width: 0; }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-azul);
+            cursor: pointer;
+        }
+
+        /* MAIN CONTENT */
+        .content-section {
+            padding: 40px 0;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-fuerte);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .event-info p {
+            margin-bottom: 1rem;
+        }
+        .call-to-action-text {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* GALLERY (Diseño Responsive Grid) */
+        .gallery-section {
+            padding: 40px 0;
+            background-color: var(--color-gris-claro);
+        }
+        .gallery-grid {
+            padding: 20px 0;
+        }
+        .gallery-grid .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: -15px; /* Compensa el padding de los ítems */
+        }
+        .gallery-item {
+            padding: 15px;
+            flex: 0 0 33.333%; /* 3 columnas */
+            max-width: 33.333%;
+        }
+        .item-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-suave);
+            transition: transform 0.3s ease;
+        }
+        .item-wrapper:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-fuerte);
+        }
+
+        /* SERVICES SECTION (Patrón Modular de Tarjetas) */
+        .services-section {
+            padding: 60px 0;
+            border-top: 5px solid var(--color-verde); /* Simula la barra de color */
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+        .service-card {
+            display: block;
+            background-color: var(--color-gris-claro);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-suave);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            color: var(--color-gris-oscuro);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-fuerte);
+            color: var(--color-gris-oscuro); /* Mantiene el color del texto */
+        }
+        .service-icon {
+            max-height: 80px;
+            margin: 0 auto 15px;
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background-color: var(--color-azul);
+            color: var(--color-blanco);
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--color-verde);
+        }
+        .footer-logo {
+            max-width: 100px;
+        }
+        .footer-menu {
+            list-style: none;
+        }
+        .footer-menu li {
+            margin-bottom: 10px;
+        }
+        .footer-menu a {
+            color: var(--color-blanco);
+            opacity: 0.8;
+            transition: opacity 0.3s ease, color 0.3s ease;
+        }
+        .footer-menu a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+        }
+        .social-icons a {
+            color: var(--color-blanco);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            opacity: 0.8;
+            transition: opacity 0.3s ease, color 0.3s ease;
+        }
+        .social-icons a:hover {
+            opacity: 1;
+            color: var(--color-verde);
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* FLOATING BUTTONS (Patrón Fixed) */
+        .floating-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .float-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            color: var(--color-blanco);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow-fuerte);
+            transition: transform 0.3s ease;
+        }
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+        .whatsapp-btn { background-color: #25D366; }
+        .linktree-btn { background-color: var(--color-azul); }
+
+
+        /* MEDIA QUERIES (Patrón Responsive Design) */
+        @media (max-width: 992px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .services-grid, .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .gallery-item {
+                flex: 0 0 50%;
+                max-width: 50%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* Patrón de Navegación Toggle: Ocultar el menú de escritorio */
+            .main-nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-blanco);
+                flex-direction: column;
+                padding: 10px 0;
+                box-shadow: var(--shadow-suave);
+                align-items: stretch;
+            }
+            .main-nav.nav-open ul {
+                display: flex;
+            }
+            .main-nav li {
+                margin: 5px 20px;
+                text-align: center;
+            }
+            .menu-toggle {
+                display: block; /* Mostrar el botón hamburguesa */
+            }
+            
+            .services-grid, .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-col {
+                text-align: center;
+            }
+            .footer-logo { margin: 0 auto; }
+            .gallery-item {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            .floating-buttons {
+                bottom: 10px;
+                right: 10px;
+                flex-direction: row; /* En móvil, a veces es mejor horizontal */
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="site-header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                 <img src="../images/logo_horizontal_tenis_mexico.png" alt="Logo Grand Tenis México" class="header-logo"> 
+            </a> 
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../academia.html">Academia</a></li>
+                    <li><a href="../profesores.html" class="active">Profesores</a></li>
+                    <li><a href="../torneos.html">Torneos</a></li>
+                    <li><a href="../clubes.html">Clubes</a></li>
+                    <li><a href="../contacto.html">Contacto</a></li>
+                    <li><a href="https://goo.gl/maps/KPqsBMU9KxwmjyMm6" target="_blank" class="nav-icon"><i class="fa-sharp fa-solid fa-location-dot"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="seccion-evento">
+        <section class="content-section container"> 
+            
+            <h1 class="section-title color-azul">Eventos Anteriores</h1>
+            <h2 class="section-subtitle color-verde">Curso &amp; Simposium Profesores Tenis México</h2>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/iMQzsL_Vmyw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <article class="event-info">
+                <p>Del 9 al 11 de julio del 2021 se celebró en Zapopan, Jalisco el primer <b>Curso Simposio Profesores Tenis México</b>, en el club deportivo Hacienda del Real.</p>
+                <p>70 profesores asistieron de manera presencial y también se transmitió en directo vía Streaming por diversas plataformas.</p>
+                <p>Durante 3 días, la comunidad tenística tuvo la oportunidad de compartir experiencias con 8 de los más connotados especialistas en materia de formación tenística: José Luis Fernández, Alejandro Sandoval, Güido Lorandi, Hugo Muñoz, Eduardo Vélez, Iñaki Balzola, Mario Berruti y Wilfredo González.</p>
+                <p>Según <b>José Luis Fernández</b>, Presidente y Fundador de Profesores Tenis México, “este evento representa el inicio de un proceso de enseñanza y actualización permanente e independiente; que tiene como objetivo el desarrollo de los entrenadores que entregan su vida a la formación de tenis mexicano”.</p>
+                <p><b>Tenis México Peofesores</b> abrió las puertas al diálogo entre los jóvenes entrenadores de nuestro país y los más experimentados maestros.</p>
+                <p>Este encuentro generacional representa una gran oportunidad para aprender de los errores del pasado, reconocer los aciertos y, sobre todo, rubricar el compromiso de mejorar la formación de las futuras generaciones con base en la profesionalización de los jóvenes instructores.</p>
+                <h3 class="color-azul call-to-action-text">¡Enhorabuena por el tenis mexicano!</h3>
+            </article>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="section-title color-verde">Galería</h2>
+                <div class="gallery-grid"> 
+                    <div class="row">
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/01-816x544.jpg" alt="Profesores en el Simposium">
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/02-816x816.jpg" alt="Profesores">
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/03-816x544.jpg" alt="Profesores">
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/copia-de-02curso-simposium-816x612.jpg" alt="Simposium">
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/copia-de-03curso-simposium1-816x544.jpg" alt="Profesores">
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="item-wrapper">
+                                <img src="assets/images/profesores-y-asitentes-816x612.jpg" alt="Profesores y asistentes">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="services-section">
+            <div class="container">
+                <div class="services-grid"> 
+                    <a href="../torneos.html" class="service-card">
+                        <img class="service-icon" src="../images/ico_torneos.png" alt="Icono Torneos">
+                        <h4 class="color-verde">Torneos</h4>
+                    </a>
+                    <a href="../academia.html" class="service-card">
+                        <img class="service-icon" src="../images/ico_academia.png" alt="Icono Academia">
+                        <h4 class="color-verde">Academia</h4>
+                    </a>
+                    <a href="../profesores.html" class="service-card">
+                        <img class="service-icon" src="../images/ico_profesores.png" alt="Icono Profesores">
+                        <h4 class="color-verde">Profesores</h4>
+                    </a>
+                    <a href="../clubes.html" class="service-card">
+                        <img class="service-icon" src="../images/ico_clubes.png" alt="Icono Clubes">
+                        <h4 class="color-verde">Clubes</h4>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main> 
+
+    <footer class="site-footer"> 
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../images/logo-tenis-blanco.png" alt="Logo Tenis México Blanco" class="footer-logo">
+                </div>
+                <div class="footer-col">
+                    <h4>Menú</h4>
+                    <ul class="footer-menu">
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Tenis</h4>
+                    <ul class="footer-menu">
+                        <li><a href="../academia.html">Academia</a></li>
+                        <li><a href="../profesores.html">Profesores</a></li>
+                        <li><a href="../torneos.html">Torneos</a></li>
+                        <li><a href="../clubes.html">Clubes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/GrandTenisMexico" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="http://www.instagram.com/grandtenismexico" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@tennismexicoacademy4509/videos" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> Grand Tenis México. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="linktree.html" class="float-btn linktree-btn" aria-label="Ver todos nuestros enlaces">
+            <i class="fa-sharp fa-solid fa-sitemap"></i>
+        </a>
+        <a href="https://wa.me/523311814090" target="_blank" class="float-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mainNav = document.querySelector('.main-nav');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    mainNav.classList.toggle('nav-open');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
